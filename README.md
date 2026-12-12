@@ -53,10 +53,13 @@ python3 fetch-tech.py --date 2026-12-14
 
 ## 定时运行
 
+> 路径约定：Linux 统一部署在 `/opt/tech-brief`，Windows 统一放在 `D:\tech-brief`，下文示例按此约定书写。
+
+
 Linux cron（每天 08:30）：
 
 ```cron
-30 8 * * * /path/to/tech-brief/run-daily.sh
+30 8 * * * /opt/tech-brief/run-daily.sh
 ```
 
 systemd timer：
